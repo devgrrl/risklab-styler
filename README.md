@@ -6,7 +6,7 @@ It provides deterministic atomic classes, nested selectors, conditional rules, t
 
 ![RiskLab Styler catalog showing a JSON style contract compiled live into atomic CSS rules](docs/screenshots/catalog.png)
 
-Live catalog: [devgrrl.github.io/rpwalsh.github.io/?view=all](https://devgrrl.github.io/rpwalsh.github.io/?view=all)
+Live catalog: [devgrrl.github.io/?view=all](https://devgrrl.github.io/?view=all)
 
 ```ts
 import { create, createVariants, defineVars, createTheme, props } from '@risklab/styler';
